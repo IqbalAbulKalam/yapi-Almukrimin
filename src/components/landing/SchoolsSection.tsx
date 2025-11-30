@@ -1,5 +1,5 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { School, Baby, Building } from "lucide-react";
+import { School, Baby, Building, BookHeart, LayoutGrid } from "lucide-react";
 
 const schools = [
   {
@@ -26,6 +26,18 @@ const schools = [
     description: "Program sekolah menengah atas yang komprehensif untuk menumbuhkan pemikiran kritis dan keterampilan kepemimpinan.",
     icon: Building,
   },
+  {
+    name: "Pondok Tahfidz Yapic Al-Mukrimin",
+    level: "Pendidikan Terpadu",
+    description: "Lingkungan pendidikan terpadu mulai dari jenjang menengah hingg atas, yang berbasis nilai nilai agama, kemandirian dan pekerti luhur berpedoman Al-Qur'an dan Sunnah.",
+    icon: BookHeart,
+  },
+  {
+    name: "Total 13+ Institusi Lainnya",
+    level: "Pendidikan Terpadu",
+    description: "Keseluruhan Institusi Pendidikan tersebut telah mencakup total 4 kecamatan di wilayah Kabupaten Bone.",
+    icon: LayoutGrid,
+  },
 ];
 
 export default function SchoolsSection() {
@@ -45,7 +57,7 @@ export default function SchoolsSection() {
             </p>
           </div>
         </div>
-        <div className="mx-auto grid grid-cols-1 gap-6 pt-12 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mx-auto grid grid-cols-1 gap-6 pt-12 sm:grid-cols-2 lg:grid-cols-3">
           {schools.map((school) => (
             <Card key={school.name} className="flex flex-col transition-transform duration-300 hover:scale-105 hover:shadow-lg">
               <CardHeader className="flex flex-row items-center gap-4 pb-4">
