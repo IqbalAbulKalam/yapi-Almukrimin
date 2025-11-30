@@ -9,11 +9,11 @@ import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
 
 const navItems = [
-  { href: "#profile", label: "Profile" },
-  { href: "#schools", label: "Schools" },
-  { href: "#structure", label: "Structure" },
-  { href: "#news", label: "News" },
-  { href: "#gallery", label: "Gallery" },
+  { href: "#profile", label: "Profil" },
+  { href: "#schools", label: "Madrasah" },
+  { href: "#structure", label: "Struktur" },
+  { href: "#news", label: "Berita" },
+  { href: "#gallery", label: "Galeri" },
 ];
 
 export default function Header() {
@@ -54,7 +54,7 @@ export default function Header() {
             </Link>
           ))}
           <Button asChild>
-            <Link href="#contact">Contact Us</Link>
+            <Link href="#contact">Hubungi Kami</Link>
           </Button>
         </nav>
 
@@ -89,7 +89,7 @@ export default function Header() {
                   ))}
                 </nav>
                  <Button asChild className="mt-6">
-                  <Link href="#contact" onClick={() => setIsMobileMenuOpen(false)}>Contact Us</Link>
+                  <Link href="#contact" onClick={() => setIsMobileMenuOpen(false)}>Hubungi Kami</Link>
                 </Button>
               </div>
             </SheetContent>
