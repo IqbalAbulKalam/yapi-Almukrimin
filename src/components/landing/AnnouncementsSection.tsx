@@ -6,7 +6,7 @@ import { ArrowRight } from "lucide-react";
 const announcements = [
   {
     title: "Penerimaan Siswa Baru Tahun Ajaran 2025/2026",
-    date: "1 Juni 2024",
+    date: "1 Juni 2025",
     excerpt: "Kami dengan gembira mengumumkan pembukaan pendaftaran siswa baru untuk semua jenjang. Kunjungi halaman pendaftaran kami untuk detail lebih lanjut.",
   },
   {
