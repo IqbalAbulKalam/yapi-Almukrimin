@@ -24,7 +24,7 @@ export default function HeroSection() {
         <div className="relative z-10 flex max-w-4xl flex-col items-center rounded-xl bg-card/50 p-8 backdrop-blur-sm">
             <Logo className="h-24 w-24 mb-4" />
             <h1 className="font-headline text-5xl font-bold tracking-tight text-primary md:text-7xl">
-            Yayasan Pendidikan Islam Cendikia Al Mukrimin
+            Yayasan Pendidikan Islam Cendikia Al-Mukrimin
             </h1>
             <p className="mt-6 max-w-2xl text-lg text-foreground/90 md:text-xl">
             Nurturing generations with knowledge, faith, and integrity for a brighter future.
@@ -34,7 +34,7 @@ export default function HeroSection() {
                 <Link href="#profile">Learn More</Link>
             </Button>
             <Button asChild size="lg" variant="secondary">
-                <Link href="#contact">Contact Us</Link>
+                <Link href="#contact">Hubungi Kami</Link>
             </Button>
             </div>
         </div>
