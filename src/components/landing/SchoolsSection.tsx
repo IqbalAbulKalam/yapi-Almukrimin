@@ -1,5 +1,5 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { School, Baby, Building, BookHeart, LayoutGrid } from "lucide-react";
+import { School, Baby, Building, BookOpen, LayoutGrid } from "lucide-react";
 
 const schools = [
   {
@@ -30,7 +30,7 @@ const schools = [
     name: "Pondok Tahfidz Yapic Al-Mukrimin",
     level: "Pendidikan Terpadu",
     description: "Program terpadu jenjang Menengah hingga Atas, yang berbasis nilai Agama, Kemandirian dan Pekerti Luhur berpedoman Al-Quran dan Sunnah",
-    icon: BookHeart,
+    icon: BookOpen,
   },
   {
     name: "Total 13+ Institusi Lainnya",
