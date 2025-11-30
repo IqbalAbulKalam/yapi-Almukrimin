@@ -15,7 +15,7 @@ const schools = [
     icon: School,
   },
   {
-    name: "MTsN 3 Bone",
+    name: "MTs Guppi Bulukasa",
     level: "Madrasah Tsanawiyah",
     description: "Mempersiapkan siswa untuk tantangan masa depan dengan landasan yang kuat dalam sains, seni, dan agama.",
     icon: Building,
