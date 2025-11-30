@@ -4,7 +4,7 @@ import { Users, GraduationCap, School, BookOpen } from "lucide-react";
 const stats = [
   {
     icon: Users,
-    value: "1,200+",
+    value: "3000+",
     label: "Siswa Aktif",
     description: "Di semua jenjang pendidikan kami."
   },
@@ -16,7 +16,7 @@ const stats = [
   },
   {
     icon: School,
-    value: "5",
+    value: "4",
     label: "RA dan Madrasah",
     description: "Dari taman kanak-kanak hingga sekolah menengah atas."
   },
