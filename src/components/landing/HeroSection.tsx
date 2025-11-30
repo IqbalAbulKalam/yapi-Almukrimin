@@ -22,7 +22,7 @@ export default function HeroSection() {
       <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-background/20 to-transparent" />
       <div className="absolute inset-0 flex flex-col items-center justify-center text-center text-white">
         <div className="relative z-10 flex max-w-4xl flex-col items-center rounded-xl bg-card/50 p-8 backdrop-blur-sm">
-            <Logo className="h-24 w-24 mb-4" />
+            <Logo />
             <h1 className="font-headline text-5xl font-bold tracking-tight text-primary md:text-7xl">
             Yayasan Pendidikan Islam Cendikia <span className="whitespace-nowrap">Al-Mukrimin</span>
             </h1>
@@ -31,7 +31,7 @@ export default function HeroSection() {
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
-                <Link href="#profile">Learn More</Link>
+                <Link href="#profile">Lebih Lanjut</Link>
             </Button>
             <Button asChild size="lg" variant="secondary">
                 <Link href="#contact">Hubungi Kami</Link>
