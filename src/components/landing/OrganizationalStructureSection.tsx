@@ -13,7 +13,7 @@ const team = [
     role: "Sekretaris",
   },
   {
-    name: "Ahmad Abdullah, S.E.",
+    name: "H. A. ST. Munirah HK, S.H.,S.Pd.I",
     role: "Bendahara & Direktur Keuangan",
   },
   {
