@@ -4,7 +4,7 @@ import { School, Baby, Building } from "lucide-react";
 const schools = [
   {
     name: "RA Walimpong",
-    level: "Taman Kanak-kanak",
+    level: "Raudhatul Athfal",
     description: "Lingkungan yang mendidik dan menyenangkan untuk pendidikan anak usia dini yang berakar pada nilai-nilai Islam.",
     icon: Baby,
   },
