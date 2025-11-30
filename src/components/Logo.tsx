@@ -1,8 +1,8 @@
-import Image from 'next/image';
+import Image from "next/image";
 
 const Logo = ({ className, ...props }: { className?: string }) => (
   <Image
-    src="/logo.png"
+    src="https://picsum.photos/seed/logo/50/50"
     alt="Yapic Al-Mukrimin Logo"
     width={50}
     height={50}
