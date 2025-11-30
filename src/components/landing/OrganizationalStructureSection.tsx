@@ -5,7 +5,7 @@ import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 const team = [
   {
-    name: "Dr. H. Muhammad Al-Fatih",
+    name: "H. A. ST. Maryam Sappe",
     role: "Ketua Yayasan",
   },
   {
