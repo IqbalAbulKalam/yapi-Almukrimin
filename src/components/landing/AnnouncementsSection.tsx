@@ -5,19 +5,19 @@ import { ArrowRight } from "lucide-react";
 
 const announcements = [
   {
-    title: "New Student Enrollment for 2024/2025 Academic Year",
-    date: "June 1, 2024",
-    excerpt: "We are pleased to announce the opening of new student registration for all levels. Visit our admissions page for more details.",
+    title: "Penerimaan Siswa Baru Tahun Ajaran 2024/2025",
+    date: "1 Juni 2024",
+    excerpt: "Kami dengan gembira mengumumkan pembukaan pendaftaran siswa baru untuk semua jenjang. Kunjungi halaman pendaftaran kami untuk detail lebih lanjut.",
   },
   {
-    title: "Annual Quran Memorization Competition",
-    date: "May 20, 2024",
-    excerpt: "Join us for our annual Tahfidz competition to celebrate the beautiful recitation and memorization of the Holy Quran.",
+    title: "Lomba Tahunan Menghafal Al-Quran",
+    date: "20 Mei 2024",
+    excerpt: "Ikuti kompetisi Tahfidz tahunan kami untuk merayakan keindahan bacaan dan hafalan Al-Quran.",
   },
   {
-    title: "Foundation's 20th Anniversary Charity Gala",
-    date: "May 5, 2024",
-    excerpt: "A special event to commemorate two decades of service in education and to raise funds for our scholarship program.",
+    title: "Gala Amal Peringatan 20 Tahun Yayasan",
+    date: "5 Mei 2024",
+    excerpt: "Sebuah acara khusus untuk memperingati dua dekade pelayanan di bidang pendidikan dan untuk menggalang dana bagi program beasiswa kami.",
   },
 ];
 
@@ -28,13 +28,13 @@ export default function AnnouncementsSection() {
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
             <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm font-medium">
-              News & Events
+              Berita & Acara
             </div>
             <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl text-primary">
-              Stay Updated
+              Tetap Terkini
             </h2>
             <p className="max-w-[900px] text-foreground/80 md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              Follow our latest news, announcements, and upcoming events to stay connected with our community.
+              Ikuti berita, pengumuman, dan acara mendatang kami untuk tetap terhubung dengan komunitas kami.
             </p>
           </div>
         </div>
@@ -51,7 +51,7 @@ export default function AnnouncementsSection() {
               <CardFooter>
                 <Button variant="link" asChild className="p-0 h-auto">
                   <Link href="#">
-                    Read More <ArrowRight className="ml-2 h-4 w-4" />
+                    Baca Selengkapnya <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
               </CardFooter>

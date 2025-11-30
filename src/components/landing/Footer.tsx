@@ -14,11 +14,11 @@ export default function Footer() {
             </span>
           </Link>
           <p className="max-w-xs text-primary-foreground/80">
-            Building a brighter future through faith-based education and character development.
+            Membangun masa depan yang lebih cerah melalui pendidikan berbasis iman dan pengembangan karakter.
           </p>
         </div>
         <div className="space-y-4">
-          <h3 className="font-headline text-lg font-semibold">Contact Us</h3>
+          <h3 className="font-headline text-lg font-semibold">Hubungi Kami</h3>
           <ul className="space-y-2">
             <li className="flex items-center gap-3">
               <MapPin className="h-5 w-5" />
@@ -35,7 +35,7 @@ export default function Footer() {
           </ul>
         </div>
         <div className="space-y-4">
-          <h3 className="font-headline text-lg font-semibold">Follow Us</h3>
+          <h3 className="font-headline text-lg font-semibold">Ikuti Kami</h3>
           <div className="flex space-x-4">
             <Link href="#" className="text-primary-foreground/80 hover:text-primary-foreground">
               <Facebook className="h-6 w-6" />
@@ -58,7 +58,7 @@ export default function Footer() {
             &copy; {new Date().getFullYear()} Yayasan Pendidikan Islam Cendikia Al Mukrimin.
           </p>
           <p className="text-sm text-primary-foreground/70">
-            All Rights Reserved.
+            Hak Cipta Dilindungi.
           </p>
         </div>
       </div>

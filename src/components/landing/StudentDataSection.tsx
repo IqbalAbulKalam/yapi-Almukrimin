@@ -5,26 +5,26 @@ const stats = [
   {
     icon: Users,
     value: "1,200+",
-    label: "Active Students",
-    description: "Across all our educational levels."
+    label: "Siswa Aktif",
+    description: "Di semua jenjang pendidikan kami."
   },
   {
     icon: GraduationCap,
     value: "5,000+",
-    label: "Successful Alumni",
-    description: "Contributing to society globally."
+    label: "Alumni Sukses",
+    description: "Berkontribusi pada masyarakat secara global."
   },
   {
     icon: School,
     value: "5",
-    label: "Institutions",
-    description: "From kindergarten to high school."
+    label: "Institusi",
+    description: "Dari taman kanak-kanak hingga sekolah menengah atas."
   },
   {
     icon: BookOpen,
     value: "150+",
-    label: "Dedicated Educators",
-    description: "Experts in their respective fields."
+    label: "Pendidik Berdedikasi",
+    description: "Para ahli di bidangnya masing-masing."
   }
 ];
 

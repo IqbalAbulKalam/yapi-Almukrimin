@@ -4,26 +4,26 @@ import { School, Baby, Building } from "lucide-react";
 const schools = [
   {
     name: "TK Islam Cendikia",
-    level: "Kindergarten",
-    description: "A nurturing and playful environment for early childhood education rooted in Islamic values.",
+    level: "Taman Kanak-kanak",
+    description: "Lingkungan yang mendidik dan menyenangkan untuk pendidikan anak usia dini yang berakar pada nilai-nilai Islam.",
     icon: Baby,
   },
   {
     name: "SD Islam Terpadu Al Mukrimin",
-    level: "Primary School",
-    description: "Integrated Islamic primary education focusing on academic excellence and character building.",
+    level: "Sekolah Dasar",
+    description: "Pendidikan dasar Islam terpadu yang berfokus pada keunggulan akademik dan pembentukan karakter.",
     icon: School,
   },
   {
     name: "SMP Islam Cendikia",
-    level: "Junior High School",
-    description: "Preparing students for future challenges with a strong foundation in science, arts, and religion.",
+    level: "Sekolah Menengah Pertama",
+    description: "Mempersiapkan siswa untuk tantangan masa depan dengan landasan yang kuat dalam sains, seni, dan agama.",
     icon: Building,
   },
   {
     name: "SMA Islam Cendikia",
-    level: "Senior High School",
-    description: "A comprehensive high school program fostering critical thinking and leadership skills.",
+    level: "Sekolah Menengah Atas",
+    description: "Program sekolah menengah atas yang komprehensif untuk menumbuhkan pemikiran kritis dan keterampilan kepemimpinan.",
     icon: Building,
   },
 ];
@@ -35,13 +35,13 @@ export default function SchoolsSection() {
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
             <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm font-medium">
-              Our Institutions
+              Institusi Kami
             </div>
             <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl text-primary">
-              A Path of Continuous Learning
+              Jalur Pembelajaran Berkelanjutan
             </h2>
             <p className="max-w-[900px] text-foreground/80 md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              We provide a complete educational journey from early years to pre-university, ensuring a consistent and high-quality learning experience.
+              Kami menyediakan perjalanan pendidikan lengkap dari usia dini hingga pra-universitas, memastikan pengalaman belajar yang konsisten dan berkualitas tinggi.
             </p>
           </div>
         </div>
