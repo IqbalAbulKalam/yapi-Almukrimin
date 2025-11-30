@@ -11,7 +11,7 @@ const stats = [
   {
     icon: GraduationCap,
     value: "5,000+",
-    label: "Alumni Sukses",
+    label: "Alumni",
     description: "Berkontribusi pada masyarakat secara global."
   },
   {
