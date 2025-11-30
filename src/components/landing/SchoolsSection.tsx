@@ -10,7 +10,7 @@ const schools = [
   },
   {
     name: "MIN 6 Bone",
-    level: "Sekolah Dasar",
+    level: "Madrasah Ibtidaiyah",
     description: "Pendidikan dasar Islam terpadu yang berfokus pada keunggulan akademik dan pembentukan karakter.",
     icon: School,
   },
