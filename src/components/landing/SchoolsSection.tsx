@@ -21,8 +21,8 @@ const schools = [
     icon: Building,
   },
   {
-    name: "SMA Islam Cendikia",
-    level: "Sekolah Menengah Atas",
+    name: "MAN 3 Bone",
+    level: "Madrasah Aliyah",
     description: "Program sekolah menengah atas yang komprehensif untuk menumbuhkan pemikiran kritis dan keterampilan kepemimpinan.",
     icon: Building,
   },
