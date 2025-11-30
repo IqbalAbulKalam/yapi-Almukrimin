@@ -1,0 +1,67 @@
+import Link from "next/link";
+import { Phone, Mail, MapPin, Facebook, Twitter, Instagram } from "lucide-react";
+import Logo from "@/components/Logo";
+
+export default function Footer() {
+  return (
+    <footer id="contact" className="bg-primary text-primary-foreground">
+      <div className="container mx-auto grid grid-cols-1 gap-8 px-4 py-12 md:grid-cols-3 md:px-6">
+        <div className="flex flex-col space-y-4">
+          <Link href="/" className="flex items-center gap-3">
+            <Logo className="h-10 w-10" />
+            <span className="font-headline text-xl font-bold">
+              Cendikia Al Mukrimin
+            </span>
+          </Link>
+          <p className="max-w-xs text-primary-foreground/80">
+            Building a brighter future through faith-based education and character development.
+          </p>
+        </div>
+        <div className="space-y-4">
+          <h3 className="font-headline text-lg font-semibold">Contact Us</h3>
+          <ul className="space-y-2">
+            <li className="flex items-center gap-3">
+              <MapPin className="h-5 w-5" />
+              <span>Jl. Pendidikan No. 1, Cerdas, Beriman, 12345, Indonesia</span>
+            </li>
+            <li className="flex items-center gap-3">
+              <Phone className="h-5 w-5" />
+              <span>(021) 123-4567</span>
+            </li>
+            <li className="flex items-center gap-3">
+              <Mail className="h-5 w-5" />
+              <a href="mailto:info@cendikia.org" className="hover:underline">info@cendikia.org</a>
+            </li>
+          </ul>
+        </div>
+        <div className="space-y-4">
+          <h3 className="font-headline text-lg font-semibold">Follow Us</h3>
+          <div className="flex space-x-4">
+            <Link href="#" className="text-primary-foreground/80 hover:text-primary-foreground">
+              <Facebook className="h-6 w-6" />
+              <span className="sr-only">Facebook</span>
+            </Link>
+            <Link href="#" className="text-primary-foreground/80 hover:text-primary-foreground">
+              <Twitter className="h-6 w-6" />
+              <span className="sr-only">Twitter</span>
+            </Link>
+            <Link href="#" className="text-primary-foreground/80 hover:text-primary-foreground">
+              <Instagram className="h-6 w-6" />
+              <span className="sr-only">Instagram</span>
+            </Link>
+          </div>
+        </div>
+      </div>
+      <div className="bg-primary/90">
+        <div className="container mx-auto flex h-16 items-center justify-between px-4 md:px-6">
+          <p className="text-sm text-primary-foreground/70">
+            &copy; {new Date().getFullYear()} Yayasan Pendidikan Islam Cendikia Al Mukrimin.
+          </p>
+          <p className="text-sm text-primary-foreground/70">
+            All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+}
