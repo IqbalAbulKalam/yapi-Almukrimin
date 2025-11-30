@@ -15,8 +15,8 @@ const schools = [
     icon: School,
   },
   {
-    name: "SMP Islam Cendikia",
-    level: "Sekolah Menengah Pertama",
+    name: "MTsN 3 Bone",
+    level: "Madrasah Tsanawiyah",
     description: "Mempersiapkan siswa untuk tantangan masa depan dengan landasan yang kuat dalam sains, seni, dan agama.",
     icon: Building,
   },
