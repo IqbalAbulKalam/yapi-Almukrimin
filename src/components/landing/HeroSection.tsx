@@ -27,7 +27,7 @@ export default function HeroSection() {
             Yayasan Pendidikan Islam Cendikia <span className="whitespace-nowrap">Al-Mukrimin</span>
             </h1>
             <p className="mt-6 max-w-2xl text-lg text-foreground/90 md:text-xl">
-            Nurturing generations with knowledge, faith, and integrity for a brighter future.
+            Membina generasi dengan ilmu pengetahuan, iman, dan integritas untuk masa depan yang lebih cerah.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
