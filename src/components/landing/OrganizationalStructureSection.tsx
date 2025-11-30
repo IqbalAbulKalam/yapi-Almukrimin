@@ -7,22 +7,18 @@ const team = [
   {
     name: "Dr. H. Muhammad Al-Fatih",
     role: "Ketua Yayasan",
-    image: PlaceHolderImages.find(p => p.id === 'org-member-1'),
   },
   {
     name: "Siti Aisyah, M.Pd.",
     role: "Sekretaris & Kepala Akademik",
-    image: PlaceHolderImages.find(p => p.id === 'org-member-2'),
   },
   {
     name: "Ahmad Abdullah, S.E.",
     role: "Bendahara & Direktur Keuangan",
-    image: PlaceHolderImages.find(p => p.id === 'org-member-3'),
   },
   {
     name: "Dr. Fatimah Az-Zahra",
     role: "Kepala Pendidikan Dasar & Menengah",
-    image: PlaceHolderImages.find(p => p.id === 'org-member-4'),
   },
 ];
 
@@ -48,10 +44,7 @@ export default function OrganizationalStructureSection() {
             <Card key={member.name} className="text-center">
               <CardHeader>
                 <Avatar className="mx-auto h-24 w-24 border-4 border-primary/50">
-                  {member.image && (
-                    <AvatarImage src={member.image.imageUrl} alt={member.name} data-ai-hint={member.image.imageHint} />
-                  )}
-                  <AvatarFallback>{member.name.charAt(0)}</AvatarFallback>
+                  <AvatarFallback>{member.name.split(' ').map(n => n[0]).join('')}</AvatarFallback>
                 </Avatar>
               </CardHeader>
               <CardContent>
