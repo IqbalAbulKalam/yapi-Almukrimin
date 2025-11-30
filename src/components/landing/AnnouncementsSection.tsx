@@ -10,7 +10,7 @@ const announcements = [
     excerpt: "Kami dengan gembira mengumumkan pembukaan pendaftaran siswa baru untuk semua jenjang. Kunjungi halaman pendaftaran kami untuk detail lebih lanjut.",
   },
   {
-    title: "Peringatan Maulid Nabi di Lingkungan Yapic",
+    title: "Peringatan Maulid Nabi Muhammad SAW. di Lingkungan Yapic Al-Mukrimin",
     date: "20 Mei 2024",
     excerpt: "Mari bergabung bersama kami dalam memperingati Maulid Nabi Muhammad SAW dengan serangkaian kegiatan islami.",
   },
