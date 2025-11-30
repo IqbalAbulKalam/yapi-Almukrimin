@@ -17,7 +17,7 @@ const team = [
     role: "Bendahara",
   },
   {
-    name: "Dr. Fatimah Az-Zahra",
+    name: "Rohani, S.Ag",
     role: "Kepala Pendidikan Dasar & Menengah",
   },
 ];
