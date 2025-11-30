@@ -7,7 +7,6 @@ const Logo = ({ className, ...props }: { className?: string }) => (
     width={50}
     height={50}
     className={className}
-    unoptimized
     {...props}
   />
 );
