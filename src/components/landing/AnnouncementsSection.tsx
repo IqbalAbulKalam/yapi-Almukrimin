@@ -11,7 +11,7 @@ const announcements = [
   },
   {
     title: "Peringatan Maulid Nabi Muhammad SAW. di Lingkungan Yapic Al-Mukrimin",
-    date: "20 Mei 2024",
+    date: "9 September 2025",
     excerpt: "Mari bergabung bersama kami dalam memperingati Maulid Nabi Muhammad SAW dengan serangkaian kegiatan islami.",
   },
   {
