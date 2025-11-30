@@ -10,7 +10,7 @@ const team = [
   },
   {
     name: "Jumriani, SS.,S.Pd.,M.Pd",
-    role: "Sekretaris & Kepala Akademik",
+    role: "Sekretaris",
   },
   {
     name: "Ahmad Abdullah, S.E.",
