@@ -14,7 +14,7 @@ const team = [
   },
   {
     name: "H. A. ST. Munirah HK, S.H.,S.Pd.I",
-    role: "Bendahara & Direktur Keuangan",
+    role: "Bendahara",
   },
   {
     name: "Dr. Fatimah Az-Zahra",
