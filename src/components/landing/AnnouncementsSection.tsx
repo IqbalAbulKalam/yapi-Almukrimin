@@ -15,9 +15,9 @@ const announcements = [
     excerpt: "Mari bergabung bersama kami dalam memperingati Maulid Nabi Muhammad SAW dengan serangkaian kegiatan islami.",
   },
   {
-    title: "Gala Amal Peringatan 20 Tahun Yayasan",
-    date: "5 Mei 2024",
-    excerpt: "Sebuah acara khusus untuk memperingati dua dekade pelayanan di bidang pendidikan dan untuk menggalang dana bagi program beasiswa kami.",
+    title: "Kegiatan Jalan Santai \"Kami Peduli\" Peringatan Ulang Tahun Yapic Al-Mukrimin ke-60",
+    date: "15 Agustus 2024",
+    excerpt: "Mari bergabung bersama kami dalam kegiatan jalan santai untuk memperingati ulang tahun yayasan dan meningkatkan kepedulian sosial.",
   },
 ];
 
