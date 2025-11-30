@@ -30,7 +30,7 @@ export default function Footer() {
             </li>
             <li className="flex items-center gap-3">
               <Mail className="h-5 w-5" />
-              <a href="mailto:info@cendikia.org" className="hover:underline">info@cendikia.org</a>
+              <a href="mailto:yapicbonealmukrimin@gmail.com" className="hover:underline">yapicbonealmukrimin@gmail.com</a>
             </li>
           </ul>
         </div>
