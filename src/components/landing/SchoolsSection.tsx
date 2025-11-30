@@ -29,7 +29,7 @@ const schools = [
   {
     name: "Pondok Tahfidz Yapic Al-Mukrimin",
     level: "Pendidikan Terpadu",
-    description: "Lingkungan pendidikan terpadu mulai dari jenjang menengah hingg atas, yang berbasis nilai nilai agama, kemandirian dan pekerti luhur berpedoman Al-Qur'an dan Sunnah.",
+    description: "Program terpadu jenjang Menengah hingga Atas, yang berbasis nilai Agama, Kemandirian dan Pekerti Luhur berpedoman Al-Quran dan Sunnah",
     icon: BookHeart,
   },
   {
