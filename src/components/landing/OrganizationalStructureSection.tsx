@@ -9,7 +9,7 @@ const team = [
     role: "Ketua Yayasan",
   },
   {
-    name: "Siti Aisyah, M.Pd.",
+    name: "Jumriani, SS.,S.Pd.,M.Pd",
     role: "Sekretaris & Kepala Akademik",
   },
   {
