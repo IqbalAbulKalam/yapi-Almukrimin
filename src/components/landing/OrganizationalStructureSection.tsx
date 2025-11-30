@@ -18,7 +18,7 @@ const team = [
   },
   {
     name: "Rohani, S.Ag",
-    role: "Kepala Pendidikan Dasar & Menengah",
+    role: "Dewan Pengawas",
   },
 ];
 
