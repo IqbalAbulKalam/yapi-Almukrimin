@@ -9,7 +9,7 @@ const schools = [
     icon: Baby,
   },
   {
-    name: "SD Islam Terpadu Al Mukrimin",
+    name: "MIN 6 Bone",
     level: "Sekolah Dasar",
     description: "Pendidikan dasar Islam terpadu yang berfokus pada keunggulan akademik dan pembentukan karakter.",
     icon: School,
