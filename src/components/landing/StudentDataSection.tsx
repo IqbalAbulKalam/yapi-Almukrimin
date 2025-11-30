@@ -16,7 +16,7 @@ const stats = [
   },
   {
     icon: School,
-    value: "4",
+    value: "13",
     label: "RA dan Madrasah",
     description: "Dari taman kanak-kanak hingga sekolah menengah atas."
   },
