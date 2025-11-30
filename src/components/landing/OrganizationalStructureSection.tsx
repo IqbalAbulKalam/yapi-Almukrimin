@@ -29,7 +29,7 @@ export default function OrganizationalStructureSection() {
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
             <div className="inline-block rounded-lg bg-background px-3 py-1 text-sm font-medium">
-              Kepemimpinan Kami
+              Struktural Kami
             </div>
             <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl text-primary">
               Dipandu oleh Para Visioner
