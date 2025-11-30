@@ -21,7 +21,7 @@ const schools = [
     icon: Building,
   },
   {
-    name: "MAN 3 Bone",
+    name: "MA Barugae",
     level: "Madrasah Aliyah",
     description: "Program sekolah menengah atas yang komprehensif untuk menumbuhkan pemikiran kritis dan keterampilan kepemimpinan.",
     icon: Building,
