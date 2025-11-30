@@ -22,7 +22,7 @@ export default function Footer() {
           <ul className="space-y-2">
             <li className="flex items-center gap-3">
               <MapPin className="h-5 w-5" />
-              <span>Jl. Pendidikan No. 1, Cerdas, Beriman, 12345, Indonesia</span>
+              <span>Jl. Poros Camming, Walimpong Kec. Bengo Kab. Bone</span>
             </li>
             <li className="flex items-center gap-3">
               <Phone className="h-5 w-5" />
