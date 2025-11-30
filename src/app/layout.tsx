@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'Cendikia Al Mukrimin Foundation',
+  title: 'Yapic Al-Mukrimin Foundation',
   description: 'Yayasan Pendidikan Islam Cendikia Al Mukrimin',
 };
 

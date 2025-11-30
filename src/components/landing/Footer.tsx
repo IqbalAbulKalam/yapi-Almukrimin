@@ -10,7 +10,7 @@ export default function Footer() {
           <Link href="/" className="flex items-center gap-3">
             <Logo className="h-10 w-10" />
             <span className="font-headline text-xl font-bold">
-              Cendikia Al Mukrimin
+              Yapic Al-Mukrimin
             </span>
           </Link>
           <p className="max-w-xs text-primary-foreground/80">

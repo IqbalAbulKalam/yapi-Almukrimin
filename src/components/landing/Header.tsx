@@ -39,7 +39,7 @@ export default function Header() {
         <Link href="/" className="flex items-center gap-3">
           <Logo className="h-10 w-10" />
           <span className="font-headline text-xl font-bold text-primary">
-            Cendikia Al Mukrimin
+            Yapic Al-Mukrimin
           </span>
         </Link>
 
@@ -72,7 +72,7 @@ export default function Header() {
                   <Link href="/" className="flex items-center gap-2" onClick={() => setIsMobileMenuOpen(false)}>
                     <Logo className="h-8 w-8" />
                     <span className="font-headline text-lg font-bold text-primary">
-                      Cendikia
+                      Yapic
                     </span>
                   </Link>
                 </div>
