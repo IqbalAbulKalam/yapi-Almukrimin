@@ -9,7 +9,7 @@ const schools = [
     icon: Baby,
   },
   {
-    name: "MIN 6 Bone",
+    name: "MI Talaga",
     level: "Madrasah Ibtidaiyah",
     description: "Pendidikan dasar Islam terpadu yang berfokus pada keunggulan akademik dan pembentukan karakter.",
     icon: School,
